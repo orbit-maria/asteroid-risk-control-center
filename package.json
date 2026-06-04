@@ -1,0 +1,24 @@
+{
+  "name": "asteroid-risk-control-center",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test:api": "newman run api-tests/nasa-neows.postman_collection.json --environment api-tests/nasa-neows.postman_environment.json --reporters cli,htmlextra --reporter-htmlextra-export api-tests/reports/nasa-neows-report.html --reporter-htmlextra-darkTheme",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:block1": "playwright test e2e/01-initial-state.spec.js",
+    "test:e2e:block2": "playwright test e2e/02-scan-flow.spec.js",
+    "test:e2e:block3": "playwright test e2e/03-asteroid-cards.spec.js",
+    "test:e2e:block4": "playwright test e2e/04-critical-risk.spec.js",
+    "test:e2e:block5": "playwright test e2e/05-error-handling.spec.js",
+    "test:e2e:block6": "playwright test e2e/06-accessibility.spec.js",
+    "test:e2e:block7": "playwright test e2e/07-risk-logic.spec.js",
+    "test:e2e:block8": "playwright test e2e/08-edge-cases.spec.js",
+    "test:e2e:block9": "playwright test e2e/09-console-errors.spec.js",
+    "test:all": "npm run test:api && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}

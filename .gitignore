@@ -1,0 +1,22 @@
+# Credenciales — NUNCA subir
+*.postman_environment.json
+.env
+.env.local
+
+# Dependencias
+node_modules/
+src/node_modules/
+
+# Reportes generados (artefactos)
+api-tests/reports/
+
+# Playwright
+test-results/
+playwright-report/
+
+# Vite build
+src/dist/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

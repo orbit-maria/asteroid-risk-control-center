@@ -1,0 +1,103 @@
+{
+  "element_count": 3,
+  "near_earth_objects": {
+    "2026-06-03": [
+      {
+        "id": "TEST001",
+        "neo_reference_id": "TEST001",
+        "name": "(2026 DANGER-X1)",
+        "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=TEST001",
+        "absolute_magnitude_h": 18.5,
+        "is_potentially_hazardous_asteroid": true,
+        "is_sentry_object": false,
+        "estimated_diameter": {
+          "kilometers": { "estimated_diameter_min": 0.45, "estimated_diameter_max": 0.92 },
+          "meters":     { "estimated_diameter_min": 450,  "estimated_diameter_max": 920  },
+          "miles":      { "estimated_diameter_min": 0.27, "estimated_diameter_max": 0.57 },
+          "feet":       { "estimated_diameter_min": 1476, "estimated_diameter_max": 3018 }
+        },
+        "close_approach_data": [{
+          "close_approach_date": "2026-06-03",
+          "close_approach_date_full": "2026-Jun-03 14:30",
+          "epoch_date_close_approach": 1748958600000,
+          "relative_velocity": {
+            "kilometers_per_second": "18.5",
+            "kilometers_per_hour": "66600.0",
+            "miles_per_hour": "41380.0"
+          },
+          "miss_distance": {
+            "astronomical": "0.0045",
+            "lunar": "1.75",
+            "kilometers": "673000.0",
+            "miles": "418200.0"
+          },
+          "orbiting_body": "Earth"
+        }]
+      },
+      {
+        "id": "TEST002",
+        "neo_reference_id": "TEST002",
+        "name": "(2024 SAFE-Y2)",
+        "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=TEST002",
+        "absolute_magnitude_h": 24.1,
+        "is_potentially_hazardous_asteroid": false,
+        "is_sentry_object": false,
+        "estimated_diameter": {
+          "kilometers": { "estimated_diameter_min": 0.02, "estimated_diameter_max": 0.05 },
+          "meters":     { "estimated_diameter_min": 20,   "estimated_diameter_max": 50   },
+          "miles":      { "estimated_diameter_min": 0.01, "estimated_diameter_max": 0.03 },
+          "feet":       { "estimated_diameter_min": 65,   "estimated_diameter_max": 164  }
+        },
+        "close_approach_data": [{
+          "close_approach_date": "2026-06-03",
+          "close_approach_date_full": "2026-Jun-03 18:00",
+          "epoch_date_close_approach": 1748973600000,
+          "relative_velocity": {
+            "kilometers_per_second": "8.2",
+            "kilometers_per_hour": "29520.0",
+            "miles_per_hour": "18347.0"
+          },
+          "miss_distance": {
+            "astronomical": "0.42",
+            "lunar": "163.4",
+            "kilometers": "62850000.0",
+            "miles": "39062000.0"
+          },
+          "orbiting_body": "Earth"
+        }]
+      },
+      {
+        "id": "TEST003",
+        "neo_reference_id": "TEST003",
+        "name": "(2025 WATCH-Z3)",
+        "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=TEST003",
+        "absolute_magnitude_h": 21.3,
+        "is_potentially_hazardous_asteroid": false,
+        "is_sentry_object": false,
+        "estimated_diameter": {
+          "kilometers": { "estimated_diameter_min": 0.08, "estimated_diameter_max": 0.18 },
+          "meters":     { "estimated_diameter_min": 80,   "estimated_diameter_max": 180  },
+          "miles":      { "estimated_diameter_min": 0.05, "estimated_diameter_max": 0.11 },
+          "feet":       { "estimated_diameter_min": 262,  "estimated_diameter_max": 590  }
+        },
+        "close_approach_data": [{
+          "close_approach_date": "2026-06-03",
+          "close_approach_date_full": "2026-Jun-03 22:15",
+          "epoch_date_close_approach": 1748989500000,
+          "relative_velocity": {
+            "kilometers_per_second": "12.1",
+            "kilometers_per_hour": "43560.0",
+            "miles_per_hour": "27073.0"
+          },
+          "miss_distance": {
+            "astronomical": "0.08",
+            "lunar": "31.1",
+            "kilometers": "11970000.0",
+            "miles": "7437000.0"
+          },
+          "orbiting_body": "Earth"
+        }]
+      }
+    ]
+  }
+}
