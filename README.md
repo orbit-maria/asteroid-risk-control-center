@@ -98,7 +98,7 @@ Durante la ejecución de los 69 tests automatizados se detectaron dos comportami
 ### Setup rápido
 
 ```bash
-git clone https://github.com/TU_USUARIO/asteroid-risk-control-center.git
+git clone https://github.com/orbit-maria/asteroid-risk-control-center.git
 cd asteroid-risk-control-center
 npm install
 npx playwright install chromium
